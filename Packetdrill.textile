@@ -1,0 +1,47 @@
+
+15:21:31.236262 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [S], seq 3555353265, win 65535, options [mss 1460,sackOK,TS val 3842185784 ecr 0,nop,wscale 2], length 0
+
+15:21:31.236292 IP firebolt.tproxy > 10.2.0.100.33316: Flags [S.], seq 2941280941, ack 3555353266, win 65160, options [mss 1460,sackOK,TS val 1555713482 ecr 3842185784,nop,wscale 7], length 0
+15:21:31.236472 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [.], ack 1, win 16384, options [nop,nop,TS val 3842185784 ecr 1555713482], length 0
+15:21:31.237170 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [P.], seq 1:9, ack 1, win 16384, options [nop,nop,TS val 3842185785 ecr 1555713482], length 8
+15:21:31.237182 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 9, win 509, options [nop,nop,TS val 1555713483 ecr 3842185785], length 0
+15:21:31.237276 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [P.], seq 9:213, ack 1, win 16384, options [nop,nop,TS val 3842185785 ecr 1555713482], length 204
+15:21:31.237282 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 213, win 508, options [nop,nop,TS val 1555713483 ecr 3842185785], length 0
+15:21:31.237929 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [P.], seq 213:221, ack 1, win 16384, options [nop,nop,TS val 3842185786 ecr 1555713483], length 8
+15:21:31.237936 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 221, win 508, options [nop,nop,TS val 1555713484 ecr 3842185786], length 0
+15:21:31.238044 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [P.], seq 221:262, ack 1, win 16384, options [nop,nop,TS val 3842185786 ecr 1555713484], length 41
+15:21:31.238051 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 262, win 508, options [nop,nop,TS val 1555713484 ecr 3842185786], length 0
+15:21:31.238626 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [P.], seq 262:270, ack 1, win 16384, options [nop,nop,TS val 3842185787 ecr 1555713484], length 8
+15:21:31.238633 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 270, win 508, options [nop,nop,TS val 1555713485 ecr 3842185787], length 0
+15:21:31.238743 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [.], seq 270:1718, ack 1, win 16384, options [nop,nop,TS val 3842185787 ecr 1555713485], length 1448
+15:21:31.238750 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 1718, win 501, options [nop,nop,TS val 1555713485 ecr 3842185787], length 0
+15:21:31.238757 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [P.], seq 1718:2136, ack 1, win 16384, options [nop,nop,TS val 3842185787 ecr 1555713485], length 418
+15:21:31.238760 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 2136, win 501, options [nop,nop,TS val 1555713485 ecr 3842185787], length 0
+15:21:31.239393 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [P.], seq 2136:2144, ack 1, win 16384, options [nop,nop,TS val 3842185787 ecr 1555713485], length 8
+15:21:31.239400 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 2144, win 501, options [nop,nop,TS val 1555713485 ecr 3842185787], length 0
+15:21:31.239504 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [P.], seq 2144:2150, ack 1, win 16384, options [nop,nop,TS val 3842185787 ecr 1555713485], length 6
+15:21:31.239511 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 2150, win 501, options [nop,nop,TS val 1555713486 ecr 3842185787], length 0
+15:21:31.263611 IP firebolt.tproxy > 10.2.0.100.33316: Flags [P.], seq 1:9, ack 2150, win 501, options [nop,nop,TS val 1555713510 ecr 3842185787], length 8
+15:21:31.263827 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [.], ack 9, win 16384, options [nop,nop,TS val 3842185812 ecr 1555713510], length 0
+15:21:31.396475 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [P.], seq 2150:2158, ack 9, win 16384, options [nop,nop,TS val 3842185944 ecr 1555713510], length 8
+15:21:31.396491 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 2158, win 501, options [nop,nop,TS val 1555713643 ecr 3842185944], length 0
+15:21:31.422229 ARP, Request who-has 172.16.0.2 tell 172.16.0.1, length 46
+15:21:31.422256 ARP, Reply 172.16.0.2 is-at ca:1d:1e:1e:c3:a7 (oui Unknown), length 28
+15:21:31.422398 IP 172.16.0.1.52004 > 172.16.0.2.http-alt: Flags [S], seq 1961137005, win 65535, options [mss 1460,sackOK,TS val 1873413364 ecr 0,nop,wscale 8], length 0
+15:21:31.422421 IP 172.16.0.2.http-alt > 172.16.0.1.52004: Flags [R.], seq 0, ack 1961137006, win 0, length 0
+15:21:31.425902 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [P.], seq 2158:2166, ack 9, win 16384, options [nop,nop,TS val 3842185974 ecr 1555713643], length 8
+15:21:31.425915 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 2166, win 501, options [nop,nop,TS val 1555713672 ecr 3842185974], length 0
+15:21:31.426057 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [P.], seq 2166:2170, ack 9, win 16384, options [nop,nop,TS val 3842185974 ecr 1555713672], length 4
+15:21:31.426065 IP firebolt.tproxy > 10.2.0.100.33316: Flags [.], ack 2170, win 501, options [nop,nop,TS val 1555713672 ecr 3842185974], length 0
+15:21:31.435497 IP firebolt.mdns > 224.0.0.251.mdns: 0 [2q] [2n] ANY (QM)? 2.0.16.172.in-addr.arpa. ANY (QM)? firebolt.local. (91)
+15:21:31.435575 IP firebolt.mdns > 224.0.0.251.mdns: 0*- [0q] 4/0/0 (Cache flush) A 10.2.0.1, (Cache flush) AAAA fe80::c81d:1eff:fe1e:c3a7, (Cache flush) AAAA fec0::e1ca:cda3:5c4:b5ac, (Cache flush) AAAA fec0::c81d:1eff:fe1e:c3a7 (126)
+15:21:31.436179 IP 172.16.0.2.http-alt > 172.16.0.1.52004: Flags [S.], seq 0, ack 1961137006, win 0, options [mss 1000,nop,nop,sackOK], length 0
+15:21:31.436423 IP 172.16.0.1.52004 > 172.16.0.2.http-alt: Flags [R], seq 1961137006, win 0, length 0
+15:21:31.436479 IP firebolt.tproxy > 10.2.0.100.33316: Flags [P.], seq 9:17, ack 2170, win 501, options [nop,nop,TS val 1555713683 ecr 3842185974], length 8
+15:21:31.436486 IP firebolt.tproxy > 10.2.0.100.33316: Flags [P.], seq 17:241, ack 2170, win 501, options [nop,nop,TS val 1555713683 ecr 3842185974], length 224
+15:21:31.436537 IP 172.16.0.2.http-alt > 172.16.0.1.52004: Flags [R.], seq 1, ack 1, win 0, length 0
+15:21:31.437577 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [.], ack 17, win 16384, options [nop,nop,TS val 3842185986 ecr 1555713683], length 0
+15:21:31.437609 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [.], ack 241, win 16652, options [nop,nop,TS val 3842185986 ecr 1555713683], length 0
+15:21:31.451018 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [F.], seq 2170, ack 241, win 16652, options [nop,nop,TS val 3842185999 ecr 1555713683], length 0
+15:21:31.461779 IP firebolt.tproxy > 10.2.0.100.33316: Flags [F.], seq 241, ack 2171, win 501, options [nop,nop,TS val 1555713708 ecr 3842185999], length 0
+15:21:31.461991 IP 10.2.0.100.33316 > firebolt.tproxy: Flags [.], ack 242, win 16652, options [nop,nop,TS val 3842186010 ecr 1555713708], length 0
